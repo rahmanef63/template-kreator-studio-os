@@ -1,0 +1,60 @@
+{
+  "slug": "kreator-studio-os",
+  "title": "Kreator Studio OS",
+  "sourceRepo": "https://github.com/rahmanef63/template-kreator-studio-os",
+  "sourceCommit": "3c314e62a5883ef8c17fea033cf2e30b2b487223",
+  "proposedTargetBranch": "staging",
+  "starterLineage": {
+    "repo": "https://github.com/rahmanef63/template-svelte-rust-starter",
+    "commit": "8ca1be2550b7b9fbfb7f972d8bcaa5c8794cd70d"
+  },
+  "portalListed": true,
+  "legacyLiveDemoSeparate": "https://kreator-studio-os.vercel.app",
+  "runtimeRequirements": {
+    "rustBackend": "brand-pilot",
+    "systemLibs": [
+      "libwebp7"
+    ],
+    "node": ">=26.0.0",
+    "bun": "1.5.0",
+    "singleTemplateEnv": "PILOT_TEMPLATE=kreator-studio-os"
+  },
+  "schemaTables": {
+    "v1Count": 19,
+    "uncoveredCount": 8,
+    "v2TotalCount": 27,
+    "v1Tables": [
+      "kreatorContents",
+      "kreatorVoices",
+      "kreatorScripts",
+      "kreatorCarousels",
+      "kreatorAssets",
+      "kreatorNewsletters",
+      "kreatorPerformance",
+      "kreatorComments",
+      "kreatorPackages",
+      "kreatorShowcase",
+      "kreatorJournal",
+      "kreatorTestimonials",
+      "kreatorFeaturedClients",
+      "kreatorMonetizationSources",
+      "kreatorMonetizationMonths",
+      "kreatorPayouts",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncoveredTables": [
+      "kreatorOrders",
+      "kreatorPrinciples",
+      "kreatorTimeline",
+      "subscribers",
+      "comment_threads",
+      "notion_docs",
+      "paymentOrders",
+      "paymentWebhookEvents"
+    ]
+  },
+  "paymentFeature": true,
+  "releaseState": "local-staging-prep-only"
+}

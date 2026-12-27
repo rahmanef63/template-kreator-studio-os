@@ -1,0 +1,13 @@
+{
+  "repo": "rahmanef63/template-kreator-studio-os",
+  "slug": "kreator-studio-os",
+  "foreignSlug": "personal-brand-os",
+  "title": "Kreator Studio OS",
+  "baseMainSha": "3c314e62a5883ef8c17fea033cf2e30b2b487223",
+  "candidateSourceCommit": "8c2741f",
+  "branch": "staging",
+  "additivePath": "svelte-rust-candidate",
+  "licenseAdded": false,
+  "priorCandidate": "ba393e39c98812448430336d6222eb42bb61c108",
+  "repositoryId": 1256521986
+}
